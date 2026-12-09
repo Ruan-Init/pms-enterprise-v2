@@ -10,6 +10,10 @@
 
 **Sistema completo de gestão de empresas e funcionários com suporte a múltiplos idiomas e modo escuro.**
 
+🌐 **Demo online:** https://pms-enterprise-v2.vercel.app/
+
+> Os dados do sistema são de demonstração e ficam salvos localmente no navegador — não há backend nem banco de dados.
+
 </div>
 
 ---
@@ -141,11 +145,11 @@ npm --version    # deve ser >= 9.0.0
 
 ## 🚀 Instalação
 
-### 1. Extraia o arquivo ZIP
+### 1. Clone o repositório
 
 ```bash
-unzip pms-enterprise.zip
-cd pms-enterprise
+git clone https://github.com/Ruan-Init/pms-enterprise-v2.git
+cd pms-enterprise-v2
 ```
 
 ### 2. Instale as dependências
